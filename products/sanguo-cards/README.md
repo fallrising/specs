@@ -12,7 +12,7 @@ desk_cards: [T-0454]
 
 | 項目 | 內容 |
 | --- | --- |
-| 狀態 | M1 approved（2026-11-17）；M2、M3 draft |
+| 狀態 | M1 approved（2026-12-27）；M2、M3 draft |
 | 實作 repo | 未建立（建議 `fallrising/sanguo-cards`） |
 | desk 卡 | T-0454（M1） |
 | 業務指定技術 | three.js（C-01）、純靜態網站（C-02） |
